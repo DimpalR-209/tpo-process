@@ -1,0 +1,688 @@
+{
+    "PRJ634": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "#",
+                "Impact(1=Low,5=High)",
+                "Risk",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "5",
+                "Risk description 1",
+                "4",
+                "Mitigation plan 1"
+            ],
+            [
+                "2",
+                "4",
+                "Risk description 2",
+                "3",
+                "Mitigation plan 2"
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ64": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ65": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ66": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ67": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ68": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    },
+    "PRJ69": {
+        "closerblock": "OK",
+        "projectagreementcontract(pact)": "ProjectAgreementContracT(PACt)",
+        "projectname": "HFTSLPCapacityIncrease",
+        "department": "Equities",
+        "startdate": "MISSING",
+        "duedate": null,
+        "pactstatus": "Draft",
+        "productarea": "MISSING",
+        "projectid": "PRJ634",
+        "ctoticket": "CTO-634",
+        "platform/system": "MISSING",
+        "otlprojectcode": "MISSING",
+        "projectrag": "greenGreen",
+        "primarybenefit": "MISSING",
+        "regionalbenefit": "MISSING",
+        "businessvalueproposition": "DelivercapacityimprovementsforLNplatformnecessarytoonboardHFTclients",
+        "deltablock5": "MISSING",
+        "sponsors": "WachsDavid",
+        "projectlead": "RaykhMichael",
+        "primaryteam": "RaykhMichael",
+        "otherteams": "UdayashankarArun",
+        "clearlyoutofscope": [
+            [
+                "#",
+                "Description"
+            ],
+            [
+                "1",
+                "–InsertanyOutofScopeitemshere–"
+            ]
+        ],
+        "risks": [
+            [
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…",
+                "Risks-aredefinedasthreatstotheprojectwhichmighthappeninthefuture…"
+            ],
+            [
+                "#",
+                "Risk",
+                "Impact(1=Low,5=High)",
+                "Likelihood(1=Low,5=High)",
+                "MitigationPlan"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "issues": [
+            [
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…",
+                "Issues-aredefinedasthreatswhichhavealreadymaterializedandarecausingimpacttotheproject…"
+            ],
+            [
+                "#",
+                "Issue",
+                "Impact",
+                "StatusactiveYelloworclosedBlue",
+                "PlanstoResolveorNeutralize"
+            ],
+            [
+                "1",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        "lateststatusupdate": [
+            [
+                "2025-05-23",
+                "PACtCreated-23rdMay2025"
+            ]
+        ]
+    }
+}
